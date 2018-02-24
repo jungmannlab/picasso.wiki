@@ -1,6 +1,6 @@
 Welcome to the picasso wiki!
 
-Please refer to the following pages for a function overview.
+Please refer to the following pages to learn about the different modules:
 
 [[Design|Design]] <p>
 [[Simulate|Simulate]] <p>
