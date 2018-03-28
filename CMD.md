@@ -19,7 +19,7 @@ The reconstruction parameters can be specified by adding respective arguments. I
 
 Note 1: Localize will automatically try to perform an RCC drift correction on the dataset. As this will not always work with the default settings after an unsuccessful, the program will continue with the next file. If the drift corrections succeeds, another *.hdf5 file with the drift corrected locs will be created.
 
-Note 2: Make sure to set the camera settings correctly, otherwise Photon counts are wrong plus the MLE might have problems
+Note 2: Make sure to set the camera settings correctly, otherwise Photon counts are wrong plus the MLE might have problems.
 
 ## Example
 This example shows the batch process of a folder, with movie ome.tifs that are supposed to be reconstructed and drift corrected with the 'lq'-Algorithm an a gradient of 4000.
