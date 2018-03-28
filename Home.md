@@ -7,4 +7,4 @@ Please refer to the following pages to learn about the different modules:
 [[Localize|Localize]] <p>
 [[Render|Render]] <p>
 [[Average|Average]] <p>
-[[CMD|CMD]] <p>
+[[Picasso and command line|CMD]] <p>
