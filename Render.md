@@ -14,7 +14,7 @@ Save the localizations that are within a picked region (yellow circle). Each pic
 # Tools 
 # Postprocess
 
-## Apply expressions to localizations.
+## Apply expressions to localizations
 This tool allows you to apply expressions to localizations.
 ### Examples: 
 * `x +=1` will shift all localization by one to the right
