@@ -13,3 +13,15 @@ Save the localizations that are within a picked region (yellow circle). Each pic
 # View
 # Tools 
 # Postprocess
+
+## Apply expressions to localizations.
+This tool allows you to apply expressions to localizations.
+### Examples: 
+* `x +=1` will shift all localization by one to the right
+* `x +=1;y+=1`will shift all localization by one to the right and one up
+### Notes: 
+* Using two variables in one statement is not supported (e.g. `x = y`)
+* To filter localizations use picasso filter
+### Additional commands:
+* `flip x z` will exchange the x axis with y axis if z localizations are present (side projection), similar for `flip y z`
+* `spiral r n` will plot each localization over the time of the movie in a spiral with radius r and n number of turns (e.g. to detect repetitive binding), `uspiral` to reverse
