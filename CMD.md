@@ -25,3 +25,10 @@ Note 2: Make sure to set the camera settings correctly, otherwise Photon counts 
 This example shows the batch process of a folder, with movie ome.tifs that are supposed to be reconstructed and drift corrected with the 'lq'-Algorithm an a gradient of 4000.
 
 `python -m picasso localize foldername -a lq -g 4000` or `picasso localize foldername -a lq -g 4000`
+
+# csv2hdf
+Convert csv files (thunderSTORM) to hdf. Type `python -m picasso csv2hdf filepath pixelsize`.
+Note that the following columns need to be present:
+* frame, x_nm, y_nm, sigma_nm, intensity_photon, offset_photon, uncertainty_xy_nm for 2D files
+* frame, x_nm, y_nm, z_nm, sigma1_nm, sigma2_nm, intensity_photon, offset_photon, uncertainty_xy_nm for 3D files
+
