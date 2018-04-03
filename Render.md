@@ -10,6 +10,16 @@ Save the localizations that are within a picked region (yellow circle). Each pic
 ## Save pick properties
 ## Save pick regions
 ## Load pick regions
+
+## Export as .csv for ThunderSTORM
+This will export the dataset in a *.csv file to use with ThunderSTORM. Note that for large datasets the writing of the file may take some time. Note that the pixel size value that is set in Display Settings will be used for exporting.
+
+Thefollowing columns will be exported:
+* 3D: id, frame, x [nm], y [nm], z [nm], sigma1 [nm], sigma2 [nm], intensity[photon], offset[photon], uncertainty_xy [nm]
+* 2D: id, frame, x [nm], y [nm], sigma [nm], intensity [photon], offset [photon], uncertainty_xy [nm]
+
+The uncertainty_xy is calculated as the mean of lpx and lpy. For 2D, sigma is calculated as the mean of sx and sy.
+
 # View
 # Tools 
 # Postprocess
