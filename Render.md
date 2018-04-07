@@ -20,6 +20,8 @@ Thefollowing columns will be exported:
 
 The uncertainty_xy is calculated as the mean of lpx and lpy. For 2D, sigma is calculated as the mean of sx and sy.
 
+For the case of linked localizations, a column named `detections` will be added, which contains the len parameter - that's the duration of a blinking event and not the number n of linked localizations. This is meant to be better for downstream kinetic analysis. For a gradient that is well-chosen n ~ len and for a gap size of 0 len = n.
+
 # View
 # Tools 
 # Postprocess
