@@ -6,10 +6,13 @@ Open an *.hdf5 file to open in render.
 ## Save localizations [Ctrl+S]
 Save the localizations that are currently loaded in render to an *.hdf5 file.
 ## Save picked localizations [Ctrl+Shift+S]
-Save the localizations that are within a picked region (yellow circle). Each pick will get a different group number.
+Save the localizations that are within a picked region (yellow circle). Each pick will get a different group number. To display the group number in Render, select 'Annotate picks' in Tools/Tools settings.
 ## Save pick properties
+Calculates the properties of each pick (i.e. mean frame, mean x mean y as well as kinetic information and saves it as an *.hdf5 file.
 ## Save pick regions
+Saves the positions of the picked regions (yellow circles) in a *.yaml file. The file will contain the following: A list of center positions and the value of the diameter. It is possible to manually add center positions or copy from another pick regions file with a text editor.
 ## Load pick regions
+Resets the current picked regions and loads regions from a *.yaml file that contains pick regions.
 
 ## Export as .csv for ThunderSTORM
 This will export the dataset in a *.csv file to use with ThunderSTORM. Note that for large datasets the writing of the file may take some time. Note that the pixel size value that is set in Display Settings will be used for exporting.
